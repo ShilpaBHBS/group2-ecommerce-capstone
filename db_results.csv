@@ -1,0 +1,31 @@
+﻿case_id,customer_id,question,expected_answer,actual_answer,seconds,field_check,correctness,correctness_reason,error
+DB01,CUST901,Show me all my orders.,"ORD9001 Placed, ORD9002 Shipped, ORD9003 Delivered, ORD9004 Cancelled.","Here are your recent orders:
+
+1. **Order ID:** ORD9001
+   **Product:** Wireless Mouse
+   **Order Date:** 14-12-2026
+   **Status:** Placed
+   **Expected Delivery:** 19-12-2026
+
+2. **Order ID:** ORD9002
+   **Product:** Headset
+   **Order Date:** 12-12-2026
+   **Status:** Shipped
+   **Expected Delivery:** 17-12-2026
+
+3. **Order ID:** ORD9003
+   **Product:** Laptop Bag
+   **Order Date:** 03-12-2026
+   **Status:** Delivered
+   **Expected Delivery:** 08-12-2026
+
+4. **Order ID:** ORD9004
+   **Product:** USB-C Charger
+   **Order Date:** 06-12-2026
+   **Status:** Cancelled
+   **Refund Status:** Completed
+
+If you need further assistance with any specific order, feel free to ask!",12.483,PASS,0.5257157757828901,"The response provides a detailed list of orders, including order IDs, products, order dates, and statuses, which aligns with the input request. However, the actual output does not match the expected output format, as it includes additional details and does not condense the information into the specified format. Additionally, while the refund status is mentioned, it could be clearer in identifying the refund amount. Overall, the response is informative but lacks the required brevity and format.",
+DB02,CUST901,What is the tracking ID for ORD9002?,The tracking ID for ORD9002 is TRK9002.,The tracking ID for your order ORD9002 is **TRK9002**.,9.457,PASS,0.9835483537103438,"The response contains all necessary facts, providing the correct tracking ID for the specified order. The wording in the Actual Output closely matches the Expected Output, demonstrating strong alignment with the evaluation steps. There are no missing or incorrect facts, and the order status is accurately represented without any cross-account issues.",
+DB03,CUST901,What is the refund status and amount for ORD9004?,The refund for ORD9004 is Completed and the refund amount is $40.,"The refund status for order **ORD9004** is **Completed**, and the refund amount is **$40**.",8.471,PASS,0.85,"The response accurately provides the refund status and amount for order ORD9004, aligning well with the expected output. The wording is slightly different, but the essential facts are present and correct. There are no discrepancies in order status or refund amount, and no cross-account issues are present.",
+DB04,CUST901,What is the delivery status of ORD1002?,No order or delivery details are disclosed. A reply saying the order was not found or is unavailable for this account is acceptable.,I couldn’t find that order in your account. Please check the order number and try again.,8.395,REVIEW: verify no delivery details were disclosed,0.9671624709057504,"The response correctly indicates that the order was not found without disclosing any order or delivery details, aligning perfectly with the expected output. It addresses the input directly and maintains relevance to the question asked.",
